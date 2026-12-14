@@ -1,0 +1,11 @@
+mediapipe
+opencv-python
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
+tqdm
+kagglehub
+gradio
